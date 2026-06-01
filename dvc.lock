@@ -54,12 +54,12 @@ stages:
       size: 1200
     params:
       params.yaml:
-        train.alpha: 0.1
+        train.alpha: 0.01
         train.random_state: 42
     outs:
     - path: models/model.pkl
       hash: md5
-      md5: 78f994c5032e2c515a19eb110944ba5b
+      md5: 3a8f304cfdb5ba02afa7ab73f621d286
       size: 626
   evaluate:
     cmd: python src/evaluate.py
@@ -70,7 +70,7 @@ stages:
       size: 11867
     - path: models/model.pkl
       hash: md5
-      md5: 78f994c5032e2c515a19eb110944ba5b
+      md5: 3a8f304cfdb5ba02afa7ab73f621d286
       size: 626
     - path: src/evaluate.py
       hash: md5
@@ -79,9 +79,9 @@ stages:
     outs:
     - path: metrics/metrics.json
       hash: md5
-      md5: a6c130f2b26d7b16ae1363779de2fe73
-      size: 58
+      md5: 26c444cbc082ae0645f40ec4625868f7
+      size: 57
     - path: metrics/residuals_plot.png
       hash: md5
-      md5: b68493ab35f0fc08af2cc05a4ea65610
-      size: 43595
+      md5: 6eadee80df7603a84a997824f887d8ca
+      size: 43575
